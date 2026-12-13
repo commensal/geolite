@@ -39,6 +39,13 @@ dns-ai.ru
 eu.geohide.ru
 apkmirror.com
 morphe.software
+vercel.app
+morphe.software
+unpkg.com
+sherlock-report.ai
+bitsflow.cloud
+groq.com
+
 #ADULT
 phncdn.com
 pornhub.com
