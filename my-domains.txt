@@ -28,6 +28,7 @@ gitbook.io
 clerk.com
 albinart.com
 cabrents.com
+1o1.pw
 flibusta.net
 flibusta.is
 newtis.info
@@ -35,7 +36,6 @@ dns-ai.ru
 eu.geohide.ru
 mijia.tech
 xda-developers.com
-dns-ai.ru
 eu.geohide.ru
 apkmirror.com
 morphe.software
